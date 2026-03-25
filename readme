@@ -1,0 +1,13 @@
+# 🌦️ SkyCast - Real-time Weather Insights
+
+A sleek and responsive Weather Dashboard built using HTML5, CSS3, and Vanilla JavaScript.
+
+## 🚀 Features
+- **Live Data:** Fetches real-time weather from OpenWeatherMap API.
+- **Dynamic Icons:** Icons change automatically based on weather (Rain, Clouds, Clear, etc.).
+- **Fully Responsive:** Works perfectly on Mobile, Tablet, and Desktop.
+- **Modern UI:** Glassmorphism effect with a clean aesthetic.
+
+## 🛠️ Tech Stack
+- **Frontend:** HTML, CSS (Flexbox, Media Queries), JavaScript (Fetch API, Async/Await)
+- **API:** [OpenWeatherMap](https://openweathermap.org/api)

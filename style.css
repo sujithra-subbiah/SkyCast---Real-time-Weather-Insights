@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Screen height flexible-ah irukkum */
+    padding: 15px;
+    overflow-x: hidden; /* Side-la scroll varaama thadukkum */
+}
+
+.card {
+    width: 95%; /* Mobile-la 95% space edukkum */
+    max-width: 380px; /* Laptop-la romba perusaagaadhu */
+    background: linear-gradient(135deg, #f150d6, #5b548a);
+    color: #fff;
+    padding: clamp(20px, 4vw, 35px); /* Responsive padding */
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    margin: 20px 0 100px 0; /* Footer-ku space */
+    transition: 0.3s ease;
+}
+
+/* SEARCH BAR RESPONSIVE */
+.search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.search input {
+    flex: 1;
+    border: 0;
+    outline: 0;
+    background: #ebfffc;
+    color: #555;
+    padding: 0 15px;
+    height: 45px;
+    border-radius: 30px;
+    font-size: 15px;
+    width: 100%;
+}
+
+.search button {
+    border: 0;
+    outline: 0;
+    background: #ebfffc;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* WEATHER CONTENT - Automatic Shrink */
+.weather-icon {
+    width: 35%;
+    min-width: 80px; /* Too small-ah pogaama thadukkum */
+    max-width: 140px;
+    margin-top: 15px;
+}
+
+.temp {
+    font-size: clamp(40px, 12vw, 65px);
+    margin-top: 5px;
+}
+
+.city {
+    font-size: clamp(24px, 6vw, 35px);
+    font-weight: 400;
+}
+
+/* DETAILS SECTION - Space pathaalana vertical-ah maarum */
+.details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    gap: 10px;
+    flex-wrap: wrap; /* Important: content cut aagaama keela varum */
+}
+
+.col {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    min-width: 120px;
+}
+
+.col i {
+    font-size: 22px;
+    margin-right: 8px;
+}
+
+.humidity, .wind {
+    font-size: 18px;
+}
+
+.app-title {
+    font-size: 24px;
+    color: #fffc39;
+    margin-bottom: 5px;
+}
+
+.app-subtitle {
+    font-size: 12px;
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+/* FOOTER LOGIC - Professional Fixed */
+.main-footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(8px);
+    padding: 10px 0;
+    text-align: center;
+    z-index: 1000;
+}
+
+.social-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-link {
+    color: #fff;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.footer-text {
+    font-size: 11px;
+    color: #bbb;
+    margin-top: 5px;
+}
+
+/* 📱 SUPER SMALL MOBILE FIX */
+@media (max-width: 320px) {
+    .card {
+        padding: 15px;
+    }
+    .details {
+        justify-content: center;
+    }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast - Responsive Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="card">
+        <h3 class="app-title">SkyCast</h3>
+        <p class="app-subtitle">Real-time Weather Insights</p>
+
+        <div class="search">
+            <input type="text" placeholder="Enter City Name" id="cityInput" spellcheck="false">
+            <button id="searchBtn"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div id="errorMsg" class="error-msg" style="display: none;">
+            <i class="fas fa-exclamation-triangle"></i>
+            <p style="color: #ffcccc; margin:0; font-size:14px;">Invalid city name</p>
+        </div>
+
+        <div class="weather" id="weatherBox" style="display: none;">
+            <img src="clouds.png" class="weather-icon" id="mainIcon">
+            <h1 class="temp" id="tempText">--°C</h1>
+            <h2 class="city" id="cityName">City Name</h2>
+            
+            <div class="details">
+                <div class="col">
+                    <i class="fas fa-water"></i>
+                    <div>
+                        <p class="humidity" id="humidityText">--%</p>
+                        <p class="detail-label">Humidity</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <i class="fas fa-wind"></i>
+                    <div>
+                        <p class="wind" id="windText">-- km/h</p>
+                        <p class="detail-label">Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="social-container">
+            <a href="https://github.com/sujithra-subbiah" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/s-sujithra-subbiah/" target="_blank" class="social-link"><i class="fab fa-linkedin"></i></a>
+            <a href="https://sujithra-subbiah.github.io/portfolio/" target="_blank" class="social-link"><i class="fas fa-globe"></i></a>
+        </div>
+        <p class="footer-text">© 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
